@@ -15,7 +15,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
-        <Route path='/provideers' element={<Provideers />} />
+        <Route path="/provideersx" element={<Provideers />} />
       </Routes>
     </Router>
     
@@ -23,4 +23,4 @@ function App() {
   )
 }
 
-export default App
+export default App;
